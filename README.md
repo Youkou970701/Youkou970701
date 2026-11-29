@@ -11,11 +11,12 @@
 [![Compress Tool](https://img.shields.io/github/v/release/Youkou970701/compress-tool?style=flat-square&label=压缩工具&color=5b6cff)](https://github.com/Youkou970701/compress-tool/releases/latest)
 [![ID Photo](https://img.shields.io/github/v/release/Youkou970701/id-photo-tool?style=flat-square&label=报名照助手&color=2ea44f)](https://github.com/Youkou970701/id-photo-tool/releases/latest)
 [![人生签](https://img.shields.io/badge/人生签-在线玩-d9412f?style=flat-square)](https://renshengqian.pages.dev)
+[![视频转live工具](https://img.shields.io/badge/视频转live工具-iOS-0a84ff?style=flat-square)](https://github.com/Youkou970701/live-maker)
 [![Poker Trainer](https://img.shields.io/badge/德扑训练器-在线体验-e0b04a?style=flat-square)](https://youkou970701.github.io/poker-trainer/)
 
 <br>
 
-<img src="https://skillicons.dev/icons?i=js,ts,react,vite,nodejs,electron,tailwind,cloudflare,githubactions&theme=light" alt="技术栈">
+<img src="https://skillicons.dev/icons?i=js,ts,react,vite,nodejs,electron,swift,tailwind,cloudflare,githubactions&theme=light" alt="技术栈">
 
 </div>
 
@@ -51,6 +52,35 @@
 `Electron` `ONNX Runtime` `sharp`<br>
 🔒 人脸识别和抠图都在本机<br>
 **[⬇ 下载](https://github.com/Youkou970701/id-photo-tool/releases/latest)**
+
+</td>
+</tr>
+</table>
+
+## 📱 iOS App
+
+自用起家、**全部本地处理不联网**。没上架，用自己的免费 Apple ID 在 Xcode 里装到手机（README 有步骤）。
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🌸 [视频转live工具](https://github.com/Youkou970701/live-maker)
+
+把相册视频转成实况照片，设成会动的锁屏壁纸。胶片条上框选 1–3 秒片段，封面可选片段里任意一帧或另选图片；按相机规格重编码、补全锁屏需要的元数据。无水印、不收费。
+
+`SwiftUI` `AVFoundation` `PhotoKit`<br>
+🔬 附锁屏实测：哪些画面亮屏会动、哪些不会
+
+</td>
+<td width="50%" valign="top">
+
+### 😴 [呼噜记](https://github.com/Youkou970701/snore-log)
+
+睡前点一下，起床看报告：打呼时长、最长连续打呼、疑似呼吸停顿、整夜音量曲线，关键片段能回放。
+
+`SwiftUI` `SoundAnalysis` `AlarmKit`<br>
+🔒 录音和分析都在手机上，不是医疗设备
 
 </td>
 </tr>
@@ -126,6 +156,7 @@
 | 前端 | React · Vite · Tailwind CSS |
 | 后端 | Node.js · Express · Socket.io |
 | 桌面 | Electron，GitHub Actions 自动打 macOS / Windows 安装包 |
+| iOS | SwiftUI · AVFoundation · PhotoKit |
 | 本地 AI | ONNX Runtime，模型随包内置、完全离线 |
 | 部署 | Cloudflare Workers / Pages · GitHub Pages · Vercel · 微信云开发 |
 | 协作 | 日常和 [Claude Code](https://claude.com/claude-code) · [Codex](https://openai.com/codex/) 一起写代码 |
@@ -139,6 +170,8 @@ I build small desktop and web tools that solve one annoying problem well. Everyt
 
 - **[Compression Tool](https://github.com/Youkou970701/compress-tool)**: drop in images, videos, PDFs, Office files or ZIPs and get them under a target size (e.g. "under 50 MB"). Offline, macOS + Windows, English / 日本語 / 中文 UI. **[Download](https://github.com/Youkou970701/compress-tool/releases/latest)**
 - **[Life Lottery · China](https://github.com/Youkou970701/renshengqian)** (人生签): you are born into a random Chinese province, urban or rural, rich or poor, weighted by real birth counts, then live a whole life year by year on public statistics — exams, jobs, marriage, housing, ageing parents. Chinese only. **[Play online](https://renshengqian.pages.dev)**
+- **[Video → Live Photo](https://github.com/Youkou970701/live-maker)** (iOS): turn any video clip (1–3 s) into a Live Photo you can set as a moving lock screen wallpaper. On-device, no watermark. Build it yourself with a free Apple ID.
+- **[Snore Log](https://github.com/Youkou970701/snore-log)** (iOS): records your night and reports snoring time, possible breathing pauses and loudness, with playable clips. Fully on-device, not a medical device.
 - **[Poker Trainer](https://github.com/Youkou970701/poker-trainer)**: a single-file Texas Hold'em drill book — pot odds, preflop opens, push/fold, range chart, glossary flashcards. **[Play online](https://youkou970701.github.io/poker-trainer/)**
 
 Issues and suggestions are welcome in any language.
@@ -154,6 +187,8 @@ Issues and suggestions are welcome in any language.
 
 - **[圧縮ツール](https://github.com/Youkou970701/compress-tool/blob/main/README.ja.md)**：画像・動画・PDF・Office・ZIP をドラッグするだけで、「50 MB 以下」などの目標サイズまで小さくします。オフライン動作、macOS + Windows、日本語 UI 対応。**[ダウンロード](https://github.com/Youkou970701/compress-tool/releases/latest)**
 - **[人生签（人生くじ・中国版）](https://github.com/Youkou970701/renshengqian)**：各省の実際の出生数に基づいて中国のどこかの家庭にランダムに生まれ、公開統計に沿って一年ずつ人生を送るシミュレーション。中国語のみ。**[オンラインで遊ぶ](https://renshengqian.pages.dev)**
+- **[動画→Live Photo](https://github.com/Youkou970701/live-maker)**（iOS）：動画の 1〜3 秒を切り出して Live Photo に変換し、動くロック画面の壁紙に。端末内で処理、透かしなし。
+- **[いびき記録](https://github.com/Youkou970701/snore-log)**（iOS）：一晩録音して、いびきの時間・呼吸が止まったかもしれない回数・音量を記録。すべて端末内で処理、医療機器ではありません。
 - **[ポーカートレーナー](https://github.com/Youkou970701/poker-trainer/blob/main/README.ja.md)**：HTML ファイル 1 つのテキサスホールデム問題集。ポットオッズ、プリフロップのオープン、プッシュ／フォールド、レンジ表、用語フラッシュカード。**[オンラインで試す](https://youkou970701.github.io/poker-trainer/)**
 
 Issue やご意見は日本語でも歓迎です。
