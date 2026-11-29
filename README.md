@@ -145,6 +145,18 @@
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 💉 [司美日记 · 减重针记录](https://github.com/Youkou970701/sema-diary)
+
+给在打司美格鲁肽（GLP-1 减重针）的人用的手机记录工具：打针部位轮换、剂量阶段、体重 7 日均线、吃喝和副作用，复诊时一页摘要给医生看。加到主屏幕像 App 一样用，断网也能记，联网后同步到你自己的 Cloudflare。**不提供任何用药建议。**
+
+`React` `Vite` `PWA` `Cloudflare Pages + D1`<br>
+🔒 每人自己部署一份，数据只在你自己的账号里
+
+</td>
+</tr>
 </table>
 
 **🎲 小玩意**：[彩票观察选号](https://github.com/Youkou970701/lottery-lab)（[在线](https://xiaoyang-caiyansuo.pages.dev)）· [今日运势卡](https://github.com/Youkou970701/daily-fortune-demo)
@@ -172,6 +184,7 @@ I build small desktop and web tools that solve one annoying problem well. Everyt
 - **[Life Lottery · China](https://github.com/Youkou970701/renshengqian)** (人生签): you are born into a random Chinese province, urban or rural, rich or poor, weighted by real birth counts, then live a whole life year by year on public statistics — exams, jobs, marriage, housing, ageing parents. Chinese only. **[Play online](https://renshengqian.pages.dev)**
 - **[Video → Live Photo](https://github.com/Youkou970701/live-maker)** (iOS): turn any video clip (1–3 s) into a Live Photo you can set as a moving lock screen wallpaper. On-device, no watermark. Build it yourself with a free Apple ID.
 - **[Snore Log](https://github.com/Youkou970701/snore-log)** (iOS): records your night and reports snoring time, possible breathing pauses and loudness, with playable clips. Fully on-device, not a medical device.
+- **[Sema Diary](https://github.com/Youkou970701/sema-diary)**: an offline-first PWA log for people on semaglutide (GLP-1) — injection sites, dose stages, weight trend, side effects, a one-page summary for your doctor. Self-hosted sync on your own Cloudflare. No medical advice. Chinese UI.
 - **[Poker Trainer](https://github.com/Youkou970701/poker-trainer)**: a single-file Texas Hold'em drill book — pot odds, preflop opens, push/fold, range chart, glossary flashcards. **[Play online](https://youkou970701.github.io/poker-trainer/)**
 
 Issues and suggestions are welcome in any language.
@@ -189,6 +202,7 @@ Issues and suggestions are welcome in any language.
 - **[人生签（人生くじ・中国版）](https://github.com/Youkou970701/renshengqian)**：各省の実際の出生数に基づいて中国のどこかの家庭にランダムに生まれ、公開統計に沿って一年ずつ人生を送るシミュレーション。中国語のみ。**[オンラインで遊ぶ](https://renshengqian.pages.dev)**
 - **[動画→Live Photo](https://github.com/Youkou970701/live-maker)**（iOS）：動画の 1〜3 秒を切り出して Live Photo に変換し、動くロック画面の壁紙に。端末内で処理、透かしなし。
 - **[いびき記録](https://github.com/Youkou970701/snore-log)**（iOS）：一晩録音して、いびきの時間・呼吸が止まったかもしれない回数・音量を記録。すべて端末内で処理、医療機器ではありません。
+- **[司美日記](https://github.com/Youkou970701/sema-diary)**：セマグルチド（GLP-1）注射の記録 PWA。注射部位のローテーション、用量段階、体重の推移、副作用、受診用の一枚サマリー。オフライン優先、同期は自分の Cloudflare に。医療上の助言は一切しません。中国語 UI。
 - **[ポーカートレーナー](https://github.com/Youkou970701/poker-trainer/blob/main/README.ja.md)**：HTML ファイル 1 つのテキサスホールデム問題集。ポットオッズ、プリフロップのオープン、プッシュ／フォールド、レンジ表、用語フラッシュカード。**[オンラインで試す](https://youkou970701.github.io/poker-trainer/)**
 
 Issue やご意見は日本語でも歓迎です。
